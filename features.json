@@ -1,0 +1,6166 @@
+[
+  {
+    "name": "360 View",
+    "canonicalKey": "360",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:name/360-view"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customer360.js:6",
+        "route": "/:name/360-view",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "5G Deployment Plan",
+    "canonicalKey": "5g deployment plan",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/5g-deployment-plan"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:878",
+        "route": "/5g-deployment-plan",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:118",
+        "route": "/5g-deployment-plan",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Backlog Tools",
+    "canonicalKey": "ai backlog",
+    "aliases": [
+      "AI Backlog"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AIBacklogTools",
+      "/ai-backlog"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:120",
+        "route": "/ai-backlog",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/AIBacklogTools.jsx",
+        "route": "/AIBacklogTools",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Alarm Analysis",
+    "canonicalKey": "alarm analysis",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/alarm-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:509",
+        "route": "/alarm-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Alarm Correlation",
+    "canonicalKey": "alarm correlation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AlarmCorrelation",
+      "/alarm-correlation"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:116",
+        "route": "/alarm-correlation",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/AlarmCorrelation.jsx",
+        "route": "/AlarmCorrelation",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Analyze",
+    "canonicalKey": "analyze",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/analyze",
+      "/analyze"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQualityRca.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnAnalysis.js:84",
+        "route": "/:id/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnEarlyWarning.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerHealthScore.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerSentiment.js:82",
+        "route": "/:id/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/droppedCalls.js:84",
+        "route": "/:id/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/dynamicPlanRecommendations.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/networkOutages.js:82",
+        "route": "/:id/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/outageNotification.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/sentimentRouting.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/slaCompliance.js:82",
+        "route": "/:id/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/towerPerformance.js:84",
+        "route": "/:id/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/dynamicSpectrumSharing.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/energyEfficiencyScoring.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/fiveGDeploymentPlanner.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/networkSlicingOptimizer.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/operatorBenchmarking.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/predictiveMaintenance.js:46",
+        "route": "/analyze",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "App",
+    "canonicalKey": "app",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "*"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:115",
+        "route": "*",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Apply",
+    "canonicalKey": "apply",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/rollout/apply"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:158",
+        "route": "/rollout/apply",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Appointments",
+    "canonicalKey": "appointment",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/appointments"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:84",
+        "route": "/appointments",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:33",
+        "route": "/appointments",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Bandwidth Analysis",
+    "canonicalKey": "analysis bandwidth",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/bandwidth-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:176",
+        "route": "/bandwidth-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Batch",
+    "canonicalKey": "batch",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/batch",
+      "/telemetry/batch"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQualityRca.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnEarlyWarning.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerHealthScore.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/dynamicPlanRecommendations.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/outageNotification.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/sentimentRouting.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:66",
+        "route": "/telemetry/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/dynamicSpectrumSharing.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/energyEfficiencyScoring.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/fiveGDeploymentPlanner.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/networkSlicingOptimizer.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/operatorBenchmarking.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/predictiveMaintenance.js:63",
+        "route": "/batch",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Billing Disputes",
+    "canonicalKey": "billing dispute",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/billing-disputes"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:78",
+        "route": "/billing-disputes",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:14",
+        "route": "/billing-disputes",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Billing Integrations",
+    "canonicalKey": "billing integration",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/BillingIntegrations",
+      "/billing-integrations"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:96",
+        "route": "/billing-integrations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:27",
+        "route": "/billing-integrations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/BillingIntegrations.js",
+        "route": "/BillingIntegrations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Call Quality",
+    "canonicalKey": "call quality",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/call-quality"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:70",
+        "route": "/call-quality",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:6",
+        "route": "/call-quality",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Call Quality Rca",
+    "canonicalKey": "call quality rca",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/CallQualityRCA",
+      "/call-quality-rca"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:345",
+        "route": "/call-quality-rca",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:91",
+        "route": "/call-quality-rca",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:22",
+        "route": "/call-quality-rca",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CallQualityRCA.js",
+        "route": "/CallQualityRCA",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Capabilities",
+    "canonicalKey": "capability",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/_capabilities"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:169",
+        "route": "/_capabilities",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Capacity Plan Pdf",
+    "canonicalKey": "capacity pdf plan",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/capacity-plan-pdf"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/customViews.js:156",
+        "route": "/capacity-plan-pdf",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Capacity Simulate",
+    "canonicalKey": "capacity simulate",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/capacity-simulate"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:699",
+        "route": "/capacity-simulate",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Capacity Simulator",
+    "canonicalKey": "capacity simulator",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CapacitySimulator",
+      "/capacity-simulator"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:115",
+        "route": "/capacity-simulator",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CapacitySimulator.jsx",
+        "route": "/CapacitySimulator",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Capacity Utilization",
+    "canonicalKey": "capacity utilization",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/capacity-utilization"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/customViews.js:65",
+        "route": "/capacity-utilization",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf 5G Deployment Planner Prioritizing Rollout By Demand Roi",
+    "canonicalKey": "5g by cf demand deployment planner prioritizing roi rollout",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-5g-deployment-planner-prioritizing-rollout-by-demand-roi"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:123",
+        "route": "/cf-5g-deployment-planner-prioritizing-rollout-by-demand-roi",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Automated Outage Notification System With Sms Email",
+    "canonicalKey": "automated cf email notification outage sms with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfAutomatedOutageNotificationSystemWithSmsEmail"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CfAutomatedOutageNotificationSystemWithSmsEmail.jsx",
+        "route": "/CfAutomatedOutageNotificationSystemWithSmsEmail",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Automated Outage Notification System With Sms Email Blast",
+    "canonicalKey": "automated blast cf email notification outage sms with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-automated-outage-notification-system-with-sms-email-blast"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:103",
+        "route": "/cf-automated-outage-notification-system-with-sms-email-blast",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Call Quality Root Cause Analysis Correlating With",
+    "canonicalKey": "analysis call cause cf correlating quality root with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfCallQualityRootCauseAnalysisCorrelatingWith"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CfCallQualityRootCauseAnalysisCorrelatingWith.jsx",
+        "route": "/CfCallQualityRootCauseAnalysisCorrelatingWith",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Call Quality Root Cause Analysis Correlating With Network Customer",
+    "canonicalKey": "analysis call cause cf correlating customer network quality root with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-call-quality-root-cause-analysis-correlating-with-network-customer"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:100",
+        "route": "/cf-call-quality-root-cause-analysis-correlating-with-network-customer",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Churn Early Warning System With Real Time",
+    "canonicalKey": "cf churn early real time warning with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfChurnEarlyWarningSystemWithRealTime"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CfChurnEarlyWarningSystemWithRealTime.jsx",
+        "route": "/CfChurnEarlyWarningSystemWithRealTime",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Churn Early Warning System With Real Time Scoring And Retention",
+    "canonicalKey": "and cf churn early real retention scoring time warning with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-churn-early-warning-system-with-real-time-scoring-and-retention"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:98",
+        "route": "/cf-churn-early-warning-system-with-real-time-scoring-and-retention",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Composite Customer Health Score Payment Satisfaction Churn",
+    "canonicalKey": "cf churn composite customer health payment satisfaction score",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfCompositeCustomerHealthScorePaymentSatisfactionChurn"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CfCompositeCustomerHealthScorePaymentSatisfactionChurn.jsx",
+        "route": "/CfCompositeCustomerHealthScorePaymentSatisfactionChurn",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Composite Customer Health Score Payment Satisfaction Churn Nps",
+    "canonicalKey": "cf churn composite customer health nps payment satisfaction score",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-composite-customer-health-score-payment-satisfaction-churn-nps"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:102",
+        "route": "/cf-composite-customer-health-score-payment-satisfaction-churn-nps",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Dynamic Plan Recommendations From Usage Patterns Account",
+    "canonicalKey": "account cf dynamic from patterns plan recommendations usage",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfDynamicPlanRecommendationsFromUsagePatternsAccount"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CfDynamicPlanRecommendationsFromUsagePatternsAccount.jsx",
+        "route": "/CfDynamicPlanRecommendationsFromUsagePatternsAccount",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Dynamic Plan Recommendations From Usage Patterns Account Risk",
+    "canonicalKey": "account cf dynamic from patterns plan recommendations risk usage",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-dynamic-plan-recommendations-from-usage-patterns-account-risk"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:101",
+        "route": "/cf-dynamic-plan-recommendations-from-usage-patterns-account-risk",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Dynamic Spectrum Sharing Optimization Across 4G 5G",
+    "canonicalKey": "4g 5g across cf dynamic optimization sharing spectrum",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-dynamic-spectrum-sharing-optimization-across-4g-5g"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:124",
+        "route": "/cf-dynamic-spectrum-sharing-optimization-across-4g-5g",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Dynamic Spectrum Sharing Optimization Across4G5G",
+    "canonicalKey": "across4g5g cf dynamic optimization sharing spectrum",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfDynamicSpectrumSharingOptimizationAcross4g5g"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CfDynamicSpectrumSharingOptimizationAcross4g5g.jsx",
+        "route": "/CfDynamicSpectrumSharingOptimizationAcross4g5g",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Energy Efficiency Scoring By Pue",
+    "canonicalKey": "by cf efficiency energy pue scoring",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfEnergyEfficiencyScoringByPue",
+      "/cf-energy-efficiency-scoring-by-pue"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:126",
+        "route": "/cf-energy-efficiency-scoring-by-pue",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CfEnergyEfficiencyScoringByPue.jsx",
+        "route": "/CfEnergyEfficiencyScoringByPue",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Network Slicing Optimizer For Urllc Embb Mmtc",
+    "canonicalKey": "cf embb for mmtc network optimizer slicing urllc",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfNetworkSlicingOptimizerForUrllcEmbbMmtc"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CfNetworkSlicingOptimizerForUrllcEmbbMmtc.jsx",
+        "route": "/CfNetworkSlicingOptimizerForUrllcEmbbMmtc",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Network Slicing Optimizer For Urllc Embb Mmtc Service",
+    "canonicalKey": "cf embb for mmtc network optimizer service slicing urllc",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-network-slicing-optimizer-for-urllc-embb-mmtc-service"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:127",
+        "route": "/cf-network-slicing-optimizer-for-urllc-embb-mmtc-service",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Operator Bench Marking Dashboard Comparing Peer Carriers",
+    "canonicalKey": "bench carrier cf comparing dashboard marking operator peer",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfOperatorBenchMarkingDashboardComparingPeerCarriers",
+      "/cf-operator-bench-marking-dashboard-comparing-peer-carriers"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:128",
+        "route": "/cf-operator-bench-marking-dashboard-comparing-peer-carriers",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CfOperatorBenchMarkingDashboardComparingPeerCarriers.jsx",
+        "route": "/CfOperatorBenchMarkingDashboardComparingPeerCarriers",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Predictive Maintenance Flagging Equipment Likely To Fail",
+    "canonicalKey": "cf equipment fail flagging likely maintenance predictive to",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfPredictiveMaintenanceFlaggingEquipmentLikelyToFail",
+      "/cf-predictive-maintenance-flagging-equipment-likely-to-fail"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:125",
+        "route": "/cf-predictive-maintenance-flagging-equipment-likely-to-fail",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CfPredictiveMaintenanceFlaggingEquipmentLikelyToFail.jsx",
+        "route": "/CfPredictiveMaintenanceFlaggingEquipmentLikelyToFail",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Sentiment Driven Routing Escalating Negative Calls To",
+    "canonicalKey": "calls cf driven escalating negative routing sentiment to",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfSentimentDrivenRoutingEscalatingNegativeCallsTo"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CfSentimentDrivenRoutingEscalatingNegativeCallsTo.jsx",
+        "route": "/CfSentimentDrivenRoutingEscalatingNegativeCallsTo",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf Sentiment Driven Routing Escalating Negative Calls To Specialists",
+    "canonicalKey": "calls cf driven escalating negative routing sentiment specialist to",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-sentiment-driven-routing-escalating-negative-calls-to-specialists"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:99",
+        "route": "/cf-sentiment-driven-routing-escalating-negative-calls-to-specialists",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cf5G Deployment Planner Prioritizing Rollout By Demand",
+    "canonicalKey": "by cf5g demand deployment planner prioritizing rollout",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Cf5gDeploymentPlannerPrioritizingRolloutByDemand"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/Cf5gDeploymentPlannerPrioritizingRolloutByDemand.jsx",
+        "route": "/Cf5gDeploymentPlannerPrioritizingRolloutByDemand",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Churn Analysis",
+    "canonicalKey": "analysis churn",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/churn-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:75",
+        "route": "/churn-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:11",
+        "route": "/churn-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Churn Predict",
+    "canonicalKey": "churn predict",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/ChurnPredict",
+      "/churn-predict"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:304",
+        "route": "/churn-predict",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:90",
+        "route": "/churn-predict",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:21",
+        "route": "/churn-predict",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/ChurnPredict.js",
+        "route": "/ChurnPredict",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Codex Custom Viz Feature",
+    "canonicalKey": "codex custom viz",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CodexCustomVizFeature"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
+        "route": "/CodexCustomVizFeature",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
+        "route": "/CodexCustomVizFeature",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Codex Operations Feature",
+    "canonicalKey": "codex operations",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CodexOperationsFeature"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
+        "route": "/CodexOperationsFeature",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
+        "route": "/CodexOperationsFeature",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Completions",
+    "canonicalKey": "completion",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/v1/chat/completions"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiHelper.js:43",
+        "route": "/api/v1/chat/completions",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:62",
+        "route": "/api/v1/chat/completions",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Contact Threads",
+    "canonicalKey": "contact thread",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ContactThreads",
+      "/contact-threads"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:95",
+        "route": "/contact-threads",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:26",
+        "route": "/contact-threads",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/ContactThreads.js",
+        "route": "/ContactThreads",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Correlate Alarms",
+    "canonicalKey": "alarm correlate",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/correlate-alarms"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:752",
+        "route": "/correlate-alarms",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Cost Analysis",
+    "canonicalKey": "analysis cost",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cost-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:435",
+        "route": "/cost-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Coverage Analysis",
+    "canonicalKey": "analysis coverage",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/coverage-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:250",
+        "route": "/coverage-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Coverage Heatmap",
+    "canonicalKey": "coverage heatmap",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/coverage-heatmap"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/customViews.js:107",
+        "route": "/coverage-heatmap",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Coverage Map",
+    "canonicalKey": "coverage map",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CoverageMap",
+      "/coverage-map"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:114",
+        "route": "/coverage-map",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CoverageMap.jsx",
+        "route": "/CoverageMap",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Custom Views",
+    "canonicalKey": "custom view",
+    "aliases": [
+      "Custom Views Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CustomViewsPage",
+      "/custom-views"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:114",
+        "route": "/custom-views",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:28",
+        "route": "/custom-views",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:121",
+        "route": "/custom-views",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/CustomViewsPage.jsx",
+        "route": "/CustomViewsPage",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Custom Viz",
+    "canonicalKey": "custom viz",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/codex/custom-viz"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:66",
+        "route": "/codex/custom-viz",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:107",
+        "route": "/codex/custom-viz",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Customer 360",
+    "canonicalKey": "360 customer",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/customer-360"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:87",
+        "route": "/customer-360",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:18",
+        "route": "/customer-360",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Customer Health Score",
+    "canonicalKey": "customer health score",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/CustomerHealthScore",
+      "/customer-health-score"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:437",
+        "route": "/customer-health-score",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:93",
+        "route": "/customer-health-score",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:24",
+        "route": "/customer-health-score",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CustomerHealthScore.js",
+        "route": "/CustomerHealthScore",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Customer Id",
+    "canonicalKey": "customer id",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:provider/customer/:customerId"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingIntegrations.js:35",
+        "route": "/:provider/customer/:customerId",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Customer Profile360",
+    "canonicalKey": "customer profile360",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CustomerProfile360"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CustomerProfile360.js",
+        "route": "/CustomerProfile360",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Customer Profiles",
+    "canonicalKey": "customer profile",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/customer-profiles"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:81",
+        "route": "/customer-profiles",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:30",
+        "route": "/customer-profiles",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Customer Sentiment",
+    "canonicalKey": "customer sentiment",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/customer-sentiment"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:77",
+        "route": "/customer-sentiment",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:13",
+        "route": "/customer-sentiment",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Dashboard",
+    "canonicalKey": "dashboard",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Dashboard"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/Dashboard.js",
+        "route": "/Dashboard",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/Dashboard.jsx",
+        "route": "/Dashboard",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Db",
+    "canonicalKey": "db",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "db"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:120",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:151",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:19",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:233",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:306",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:347",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:388",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:442",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:495",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/appointments.js:19",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/appointments.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/appointments.js:47",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/appointments.js:64",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/appointments.js:8",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/auth.js:9",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingDisputes.js:16",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingDisputes.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingDisputes.js:42",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingDisputes.js:57",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingDisputes.js:73",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingDisputes.js:84",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQuality.js:18",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQuality.js:33",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQuality.js:44",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQuality.js:59",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQuality.js:75",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQuality.js:86",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnAnalysis.js:18",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnAnalysis.js:33",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnAnalysis.js:44",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnAnalysis.js:59",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnAnalysis.js:75",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnAnalysis.js:86",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/contactThreads.js:43",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/contactThreads.js:60",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/contactThreads.js:76",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/contactThreads.js:90",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:252",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:267",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:290",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:321",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customer360.js:104",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customer360.js:8",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerProfiles.js:19",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerProfiles.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerProfiles.js:47",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerProfiles.js:64",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerProfiles.js:8",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerSentiment.js:16",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerSentiment.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerSentiment.js:42",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerSentiment.js:57",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerSentiment.js:73",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerSentiment.js:84",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/droppedCalls.js:18",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/droppedCalls.js:33",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/droppedCalls.js:44",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/droppedCalls.js:59",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/droppedCalls.js:75",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/droppedCalls.js:86",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/networkOutages.js:16",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/networkOutages.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/networkOutages.js:42",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/networkOutages.js:57",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/networkOutages.js:73",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/networkOutages.js:84",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/npsPrediction.js:25",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/npsPrediction.js:40",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/npsPrediction.js:51",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/npsPrediction.js:66",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/npsPrediction.js:82",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/npsPrediction.js:93",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/paymentHistory.js:19",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/paymentHistory.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/paymentHistory.js:47",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/paymentHistory.js:64",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/paymentHistory.js:8",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/planRecommendations.js:16",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/planRecommendations.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/planRecommendations.js:42",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/planRecommendations.js:57",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/planRecommendations.js:73",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/planRecommendations.js:84",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/proactiveIssues.js:16",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/proactiveIssues.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/proactiveIssues.js:42",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/proactiveIssues.js:57",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/proactiveIssues.js:73",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/proactiveIssues.js:84",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/slaCompliance.js:16",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/slaCompliance.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/slaCompliance.js:42",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/slaCompliance.js:57",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/slaCompliance.js:73",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/slaCompliance.js:84",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/supportTickets.js:19",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/supportTickets.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/supportTickets.js:48",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/supportTickets.js:65",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/supportTickets.js:8",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/towerPerformance.js:18",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/towerPerformance.js:33",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/towerPerformance.js:44",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/towerPerformance.js:59",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/towerPerformance.js:75",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/towerPerformance.js:86",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/usageTracking.js:19",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/usageTracking.js:31",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/usageTracking.js:47",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/usageTracking.js:64",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/usageTracking.js:8",
+        "route": "db",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Demand Analysis",
+    "canonicalKey": "analysis demand",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/demand-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:287",
+        "route": "/demand-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Deployment5 G Plan",
+    "canonicalKey": "deployment5 g plan",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Deployment5GPlan"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/Deployment5GPlan.jsx",
+        "route": "/Deployment5GPlan",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Dispatch Plan",
+    "canonicalKey": "dispatch plan",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/dispatch-plan"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:231",
+        "route": "/dispatch-plan",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Dropped Calls",
+    "canonicalKey": "call dropped",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/dropped-calls"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:71",
+        "route": "/dropped-calls",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:7",
+        "route": "/dropped-calls",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Dynamic Plan Recommendations",
+    "canonicalKey": "dynamic plan recommendation",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/DynamicPlanRecommendations",
+      "/dynamic-plan-recommendations"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:490",
+        "route": "/dynamic-plan-recommendations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:94",
+        "route": "/dynamic-plan-recommendations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:25",
+        "route": "/dynamic-plan-recommendations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/DynamicPlanRecommendations.js",
+        "route": "/DynamicPlanRecommendations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Energy Analysis",
+    "canonicalKey": "analysis energy",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/energy-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:657",
+        "route": "/energy-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Energy Efficiency Score",
+    "canonicalKey": "efficiency energy score",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/energy-efficiency-score"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:1036",
+        "route": "/energy-efficiency-score",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Energy Optimize",
+    "canonicalKey": "energy optimize",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/energy-optimize"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:799",
+        "route": "/energy-optimize",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Energy Optimizer",
+    "canonicalKey": "energy optimizer",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/EnergyOptimizer",
+      "/energy-optimizer"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:117",
+        "route": "/energy-optimizer",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/EnergyOptimizer.jsx",
+        "route": "/EnergyOptimizer",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Env",
+    "canonicalKey": "env",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "../.env"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/server.js:1",
+        "route": "../.env",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/db.js:2",
+        "route": "../.env",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/middleware/auth.js:2",
+        "route": "../.env",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:7",
+        "route": "../.env",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/auth.js:6",
+        "route": "../.env",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/seed.js:2",
+        "route": "../.env",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/server.js:4",
+        "route": "../.env",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Escalation Rules",
+    "canonicalKey": "escalation rule",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/escalation-rules"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:250",
+        "route": "/escalation-rules",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:265",
+        "route": "/escalation-rules",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Export Csv",
+    "canonicalKey": "csv export",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/scenario/export-csv"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:121",
+        "route": "/scenario/export-csv",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Feature Page",
+    "canonicalKey": "feature page",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/FeaturePage"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/FeaturePage.js",
+        "route": "/FeaturePage",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Fiber Analysis",
+    "canonicalKey": "analysis fiber",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/fiber-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:583",
+        "route": "/fiber-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap All Major Planning Functions Are AI Driven",
+    "canonicalKey": "ai all are driven functions gap major planning",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAllMajorPlanningFunctionsAreAiDriven"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapAllMajorPlanningFunctionsAreAiDriven.jsx",
+        "route": "/GapAllMajorPlanningFunctionsAreAiDriven",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap All Major Planning Functions Are AI Driven Minimal Gaps",
+    "canonicalKey": "ai all are driven functions gap gaps major minimal planning",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-all-major-planning-functions-are-ai-driven-minimal-gaps"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:129",
+        "route": "/gap-all-major-planning-functions-are-ai-driven-minimal-gaps",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap Critical No AI Endpoints For Churn Prediction",
+    "canonicalKey": "ai churn critical endpoints for gap no prediction",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapCriticalNoAiEndpointsForChurnPrediction"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapCriticalNoAiEndpointsForChurnPrediction.jsx",
+        "route": "/GapCriticalNoAiEndpointsForChurnPrediction",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap Critical No AI Endpoints For Churn Prediction Sentiment",
+    "canonicalKey": "ai churn critical endpoints for gap no prediction sentiment",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-critical-no-ai-endpoints-for-churn-prediction-sentiment"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:104",
+        "route": "/gap-critical-no-ai-endpoints-for-churn-prediction-sentiment",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap Limited Billing System Integrations Only Stub Layer",
+    "canonicalKey": "billing gap integrations layer limited only stub",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapLimitedBillingSystemIntegrationsOnlyStubLayer"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapLimitedBillingSystemIntegrationsOnlyStubLayer.jsx",
+        "route": "/GapLimitedBillingSystemIntegrationsOnlyStubLayer",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap Limited Billing System Integrations Only Stub Layer No",
+    "canonicalKey": "billing gap integrations layer limited no only stub",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-limited-billing-system-integrations-only-stub-layer-no"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:108",
+        "route": "/gap-limited-billing-system-integrations-only-stub-layer-no",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap Limited Notifications One Reference Only Not A",
+    "canonicalKey": "a gap limited not notifications one only reference",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapLimitedNotificationsOneReferenceOnlyNotA"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapLimitedNotificationsOneReferenceOnlyNotA.jsx",
+        "route": "/GapLimitedNotificationsOneReferenceOnlyNotA",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap Limited Notifications One Reference Only Not A Full",
+    "canonicalKey": "a full gap limited not notifications one only reference",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-limited-notifications-one-reference-only-not-a-full"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:112",
+        "route": "/gap-limited-notifications-one-reference-only-not-a-full",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No AI Suggested Sla Recovery Playbooks",
+    "canonicalKey": "ai gap no playbook recovery sla suggested",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoAiSuggestedSlaRecoveryPlaybooks",
+      "/gap-no-ai-suggested-sla-recovery-playbooks"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:131",
+        "route": "/gap-no-ai-suggested-sla-recovery-playbooks",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoAiSuggestedSlaRecoveryPlaybooks.jsx",
+        "route": "/GapNoAiSuggestedSlaRecoveryPlaybooks",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Audit Logging",
+    "canonicalKey": "audit gap logging no",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoAuditLogging",
+      "/gap-no-audit-logging"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:113",
+        "route": "/gap-no-audit-logging",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapNoAuditLogging.jsx",
+        "route": "/GapNoAuditLogging",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Capacity Roadmap Planning Budgeting Module",
+    "canonicalKey": "budgeting capacity gap no planning roadmap",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoCapacityRoadmapPlanningBudgetingModule",
+      "/gap-no-capacity-roadmap-planning-budgeting-module"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:135",
+        "route": "/gap-no-capacity-roadmap-planning-budgeting-module",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoCapacityRoadmapPlanningBudgetingModule.jsx",
+        "route": "/GapNoCapacityRoadmapPlanningBudgetingModule",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Conversational Customer Service Copilot",
+    "canonicalKey": "conversational copilot customer gap no service",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoConversationalCustomerServiceCopilot",
+      "/gap-no-conversational-customer-service-copilot"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:105",
+        "route": "/gap-no-conversational-customer-service-copilot",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapNoConversationalCustomerServiceCopilot.jsx",
+        "route": "/GapNoConversationalCustomerServiceCopilot",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Conversational Network Planning Copilot",
+    "canonicalKey": "conversational copilot gap network no planning",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoConversationalNetworkPlanningCopilot",
+      "/gap-no-conversational-network-planning-copilot"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:130",
+        "route": "/gap-no-conversational-network-planning-copilot",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoConversationalNetworkPlanningCopilot.jsx",
+        "route": "/GapNoConversationalNetworkPlanningCopilot",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Correlation Engine Between Network Performance And",
+    "canonicalKey": "and between correlation engine gap network no performance",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoCorrelationEngineBetweenNetworkPerformanceAnd"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapNoCorrelationEngineBetweenNetworkPerformanceAnd.jsx",
+        "route": "/GapNoCorrelationEngineBetweenNetworkPerformanceAnd",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Correlation Engine Between Network Performance And Satisfaction",
+    "canonicalKey": "and between correlation engine gap network no performance satisfaction",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-no-correlation-engine-between-network-performance-and-satisfaction"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:110",
+        "route": "/gap-no-correlation-engine-between-network-performance-and-satisfaction",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Customer Self Service Portal",
+    "canonicalKey": "customer gap no portal self service",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoCustomerSelfServicePortal",
+      "/gap-no-customer-self-service-portal"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:109",
+        "route": "/gap-no-customer-self-service-portal",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapNoCustomerSelfServicePortal.jsx",
+        "route": "/GapNoCustomerSelfServicePortal",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Integration With Network Management Systems Ericsson",
+    "canonicalKey": "ericsson gap integration network no systems with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoIntegrationWithNetworkManagementSystemsEricsson"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoIntegrationWithNetworkManagementSystemsEricsson.jsx",
+        "route": "/GapNoIntegrationWithNetworkManagementSystemsEricsson",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Integration With Network Management Systems Ericsson Nokia",
+    "canonicalKey": "ericsson gap integration network no nokia systems with",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-no-integration-with-network-management-systems-ericsson-nokia"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:132",
+        "route": "/gap-no-integration-with-network-management-systems-ericsson-nokia",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Multi Channel Contact History Phone Sms",
+    "canonicalKey": "channel contact gap history multi no phone sms",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoMultiChannelContactHistoryPhoneSms"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapNoMultiChannelContactHistoryPhoneSms.jsx",
+        "route": "/GapNoMultiChannelContactHistoryPhoneSms",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Multi Channel Contact History Phone Sms Email Chat",
+    "canonicalKey": "channel chat contact email gap history multi no phone sms",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-no-multi-channel-contact-history-phone-sms-email-chat"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:107",
+        "route": "/gap-no-multi-channel-contact-history-phone-sms-email-chat",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Multi Tenant Network Operator Separation",
+    "canonicalKey": "gap multi network no operator separation tenant",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoMultiTenantNetworkOperatorSeparation",
+      "/gap-no-multi-tenant-network-operator-separation"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:138",
+        "route": "/gap-no-multi-tenant-network-operator-separation",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoMultiTenantNetworkOperatorSeparation.jsx",
+        "route": "/GapNoMultiTenantNetworkOperatorSeparation",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Notification System",
+    "canonicalKey": "gap no notification",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoNotificationSystem",
+      "/gap-no-notification-system"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:137",
+        "route": "/gap-no-notification-system",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoNotificationSystem.jsx",
+        "route": "/GapNoNotificationSystem",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Real Time Network Telemetry Ingestion",
+    "canonicalKey": "gap ingestion network no real telemetry time",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoRealTimeNetworkTelemetryIngestion",
+      "/gap-no-real-time-network-telemetry-ingestion"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:133",
+        "route": "/gap-no-real-time-network-telemetry-ingestion",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoRealTimeNetworkTelemetryIngestion.jsx",
+        "route": "/GapNoRealTimeNetworkTelemetryIngestion",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Retention Offer Optimizer",
+    "canonicalKey": "gap no offer optimizer retention",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoRetentionOfferOptimizer",
+      "/gap-no-retention-offer-optimizer"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:106",
+        "route": "/gap-no-retention-offer-optimizer",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapNoRetentionOfferOptimizer.jsx",
+        "route": "/GapNoRetentionOfferOptimizer",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Webhooks For Alarm Correlation Events",
+    "canonicalKey": "alarm correlation event for gap no webhooks",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoWebhooksForAlarmCorrelationEvents",
+      "/gap-no-webhooks-for-alarm-correlation-events"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:136",
+        "route": "/gap-no-webhooks-for-alarm-correlation-events",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoWebhooksForAlarmCorrelationEvents.jsx",
+        "route": "/GapNoWebhooksForAlarmCorrelationEvents",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Webhooks For Outage Events",
+    "canonicalKey": "event for gap no outage webhooks",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoWebhooksForOutageEvents",
+      "/gap-no-webhooks-for-outage-events"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:111",
+        "route": "/gap-no-webhooks-for-outage-events",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/GapNoWebhooksForOutageEvents.jsx",
+        "route": "/GapNoWebhooksForOutageEvents",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No What If Scenario Ui Export To",
+    "canonicalKey": "export gap if no scenario to ui what",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoWhatIfScenarioUiExportTo"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/GapNoWhatIfScenarioUiExportTo.jsx",
+        "route": "/GapNoWhatIfScenarioUiExportTo",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Gap No What If Scenario Ui Export To Excel Powerpoint",
+    "canonicalKey": "excel export gap if no powerpoint scenario to ui what",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-no-what-if-scenario-ui-export-to-excel-powerpoint"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:134",
+        "route": "/gap-no-what-if-scenario-ui-export-to-excel-powerpoint",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Health",
+    "canonicalKey": "health",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/health"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/server.js:52",
+        "route": "/api/health",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/server.js:64",
+        "route": "/api/health",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "History",
+    "canonicalKey": "history",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/history"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQualityRca.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnEarlyWarning.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerHealthScore.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/dynamicPlanRecommendations.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapCriticalNoAiEndpointsForChurnPredictionSentiment.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapLimitedBillingSystemIntegrationsOnlyStubLayerNo.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapLimitedNotificationsOneReferenceOnlyNotAFull.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoAuditLogging.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoConversationalCustomerServiceCopilot.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoCorrelationEngineBetweenNetworkPerformanceAndSatisfaction.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoCustomerSelfServicePortal.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoMultiChannelContactHistoryPhoneSmsEmailChat.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoRetentionOfferOptimizer.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoWebhooksForOutageEvents.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/outageNotification.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/sentimentRouting.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:854",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/dynamicSpectrumSharing.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/energyEfficiencyScoring.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/fiveGDeploymentPlanner.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapAllMajorPlanningFunctionsAreAiDrivenMinimalGaps.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoAiSuggestedSlaRecoveryPlaybooks.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoCapacityRoadmapPlanningBudgetingModule.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoConversationalNetworkPlanningCopilot.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoIntegrationWithNetworkManagementSystemsEricssonNokia.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoMultiTenantNetworkOperatorSeparation.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoNotificationSystem.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoRealTimeNetworkTelemetryIngestion.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoWebhooksForAlarmCorrelationEvents.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoWhatIfScenarioUiExportToExcelPowerpoint.js:71",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/networkSlicingOptimizer.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/operatorBenchmarking.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/predictiveMaintenance.js:79",
+        "route": "/history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Info",
+    "canonicalKey": "info",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/info"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQualityRca.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/churnEarlyWarning.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customerHealthScore.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/dynamicPlanRecommendations.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/outageNotification.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/sentimentRouting.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/dynamicSpectrumSharing.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/energyEfficiencyScoring.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/fiveGDeploymentPlanner.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/networkSlicingOptimizer.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/operatorBenchmarking.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/predictiveMaintenance.js:94",
+        "route": "/info",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Ingest",
+    "canonicalKey": "ingest",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/telemetry/ingest"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:54",
+        "route": "/telemetry/ingest",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Interference Analysis",
+    "canonicalKey": "analysis interference",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/interference-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:472",
+        "route": "/interference-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Journey Heatmap",
+    "canonicalKey": "heatmap journey",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/journey-heatmap"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:111",
+        "route": "/journey-heatmap",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Load Analysis",
+    "canonicalKey": "analysis load",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/load-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:324",
+        "route": "/load-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Login",
+    "canonicalKey": "login",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/Login",
+      "/login"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/auth.js:7",
+        "route": "/login",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/auth.js:46",
+        "route": "/login",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Maintenance Analysis",
+    "canonicalKey": "analysis maintenance",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/maintenance-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:620",
+        "route": "/maintenance-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Map Data",
+    "canonicalKey": "data map",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/cell-towers/map-data"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/server.js:52",
+        "route": "/api/cell-towers/map-data",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Me",
+    "canonicalKey": "me",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/me"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/auth.js:36",
+        "route": "/me",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/auth.js:69",
+        "route": "/me",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Messages",
+    "canonicalKey": "message",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/messages"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/contactThreads.js:74",
+        "route": "/:id/messages",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/contactThreads.js:88",
+        "route": "/:id/messages",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Monthly Report",
+    "canonicalKey": "monthly report",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/monthly-report"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:207",
+        "route": "/monthly-report",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Network Health",
+    "canonicalKey": "health network",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/network-health"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/stats.js:74",
+        "route": "/network-health",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Network Outages",
+    "canonicalKey": "network outage",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/network-outages"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:76",
+        "route": "/network-outages",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:12",
+        "route": "/network-outages",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Network Slicing Optimize",
+    "canonicalKey": "network optimize slicing",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/network-slicing-optimize"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:996",
+        "route": "/network-slicing-optimize",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Non AI Feature Page",
+    "canonicalKey": "ai non",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NonAIFeaturePage"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/NonAIFeaturePage.js",
+        "route": "/NonAIFeaturePage",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Nps Forecast",
+    "canonicalKey": "forecast nps",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/NPSForecast",
+      "/nps-forecast"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:149",
+        "route": "/nps-forecast",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:89",
+        "route": "/nps-forecast",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:20",
+        "route": "/nps-forecast",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/NPSForecast.js",
+        "route": "/NPSForecast",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Nps Prediction",
+    "canonicalKey": "nps prediction",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/nps-prediction"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:74",
+        "route": "/nps-prediction",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:10",
+        "route": "/nps-prediction",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Nps Trend",
+    "canonicalKey": "nps trend",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/nps-trend"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/customViews.js:68",
+        "route": "/nps-trend",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Operations",
+    "canonicalKey": "operation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/codex/operations"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:67",
+        "route": "/codex/operations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:108",
+        "route": "/codex/operations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Outreach Campaigns",
+    "canonicalKey": "campaign outreach",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/outreach-campaigns"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:118",
+        "route": "/outreach-campaigns",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Payment History",
+    "canonicalKey": "history payment",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/payment-history"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:83",
+        "route": "/payment-history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:32",
+        "route": "/payment-history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Plan Recommendations",
+    "canonicalKey": "plan recommendation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/plan-recommendations"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:72",
+        "route": "/plan-recommendations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:8",
+        "route": "/plan-recommendations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Predict",
+    "canonicalKey": "predict",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/predict"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/callQuality.js:84",
+        "route": "/:id/predict",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/npsPrediction.js:91",
+        "route": "/:id/predict",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Predictive Maintenance",
+    "canonicalKey": "maintenance predictive",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/PredictiveMaintenance",
+      "/predictive-maintenance"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:915",
+        "route": "/predictive-maintenance",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:119",
+        "route": "/predictive-maintenance",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/PredictiveMaintenance.jsx",
+        "route": "/PredictiveMaintenance",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Proactive Care",
+    "canonicalKey": "care proactive",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/ProactiveCare",
+      "/proactive-care"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:17",
+        "route": "/proactive-care",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:88",
+        "route": "/proactive-care",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:19",
+        "route": "/proactive-care",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/ProactiveCare.js",
+        "route": "/ProactiveCare",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Proactive Issues",
+    "canonicalKey": "issue proactive",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/proactive-issues"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:73",
+        "route": "/proactive-issues",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:9",
+        "route": "/proactive-issues",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Project",
+    "canonicalKey": "project",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/roadmap/project"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:97",
+        "route": "/roadmap/project",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Provisioning Rules",
+    "canonicalKey": "provisioning rule",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/provisioning-rules"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/customViews.js:252",
+        "route": "/provisioning-rules",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/customViews.js:261",
+        "route": "/provisioning-rules",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Qos Analysis",
+    "canonicalKey": "analysis qos",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/qos-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:398",
+        "route": "/qos-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Recommend",
+    "canonicalKey": "recommend",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/recommend"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/planRecommendations.js:82",
+        "route": "/:id/recommend",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Reconcile",
+    "canonicalKey": "reconcile",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:provider/reconcile"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingIntegrations.js:48",
+        "route": "/:provider/reconcile",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Register",
+    "canonicalKey": "register",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/register"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/auth.js:10",
+        "route": "/register",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Resolve",
+    "canonicalKey": "resolve",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/resolve"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingDisputes.js:82",
+        "route": "/:id/resolve",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/proactiveIssues.js:82",
+        "route": "/:id/resolve",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Rollout Analysis",
+    "canonicalKey": "analysis rollout",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/rollout-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:213",
+        "route": "/rollout-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Run",
+    "canonicalKey": "run",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/run"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager",
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapCriticalNoAiEndpointsForChurnPredictionSentiment.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapLimitedBillingSystemIntegrationsOnlyStubLayerNo.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapLimitedNotificationsOneReferenceOnlyNotAFull.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoAuditLogging.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoConversationalCustomerServiceCopilot.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoCorrelationEngineBetweenNetworkPerformanceAndSatisfaction.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoCustomerSelfServicePortal.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoMultiChannelContactHistoryPhoneSmsEmailChat.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoRetentionOfferOptimizer.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/gapNoWebhooksForOutageEvents.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapAllMajorPlanningFunctionsAreAiDrivenMinimalGaps.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoAiSuggestedSlaRecoveryPlaybooks.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoCapacityRoadmapPlanningBudgetingModule.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoConversationalNetworkPlanningCopilot.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoIntegrationWithNetworkManagementSystemsEricssonNokia.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoMultiTenantNetworkOperatorSeparation.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoNotificationSystem.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoRealTimeNetworkTelemetryIngestion.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoWebhooksForAlarmCorrelationEvents.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/gapNoWhatIfScenarioUiExportToExcelPowerpoint.js:55",
+        "route": "/run",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Sentiment Routing",
+    "canonicalKey": "routing sentiment",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/SentimentRouting",
+      "/sentiment-routing"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/aiFeatures.js:383",
+        "route": "/sentiment-routing",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:92",
+        "route": "/sentiment-routing",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:23",
+        "route": "/sentiment-routing",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/SentimentRouting.js",
+        "route": "/SentimentRouting",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Sla Compliance",
+    "canonicalKey": "compliance sla",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/sla-compliance"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:79",
+        "route": "/sla-compliance",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:15",
+        "route": "/sla-compliance",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Spectrum Analysis",
+    "canonicalKey": "analysis spectrum",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/spectrum-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:361",
+        "route": "/spectrum-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Spectrum Sharing Optimize",
+    "canonicalKey": "optimize sharing spectrum",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/spectrum-sharing-optimize"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:956",
+        "route": "/spectrum-sharing-optimize",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Status",
+    "canonicalKey": "status",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/status"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "backend/routes/billingIntegrations.js:25",
+        "route": "/status",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Subscriber Analysis",
+    "canonicalKey": "analysis subscriber",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/subscriber-analysis"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:546",
+        "route": "/subscriber-analysis",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Summary",
+    "canonicalKey": "summary",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/summary"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/stats.js:7",
+        "route": "/summary",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Support Tickets",
+    "canonicalKey": "support ticket",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/support-tickets"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:82",
+        "route": "/support-tickets",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:31",
+        "route": "/support-tickets",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Sync",
+    "canonicalKey": "sync",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/nms/ericsson/sync",
+      "/nms/huawei/sync",
+      "/nms/nokia/sync"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:29",
+        "route": "/nms/ericsson/sync",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:35",
+        "route": "/nms/nokia/sync",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:41",
+        "route": "/nms/huawei/sync",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Timeline View",
+    "canonicalKey": "timeline",
+    "aliases": [
+      "Timeline"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/TimelineView",
+      "/insights/timeline"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/App.jsx:106",
+        "route": "/insights/timeline",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Tower Optimization",
+    "canonicalKey": "optimization tower",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/tower-optimization"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/ai.js:138",
+        "route": "/tower-optimization",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Tower Performance",
+    "canonicalKey": "performance tower",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/tower-performance"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:80",
+        "route": "/tower-performance",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:16",
+        "route": "/tower-performance",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Usage Tracking",
+    "canonicalKey": "tracking usage",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/usage-tracking"
+    ],
+    "sourceProjects": [
+      "AITelecomCustomerExperienceManager"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/App.js:85",
+        "route": "/usage-tracking",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/components/Layout.js:34",
+        "route": "/usage-tracking",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  },
+  {
+    "name": "Whatif",
+    "canonicalKey": "whatif",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/coverage/whatif"
+    ],
+    "sourceProjects": [
+      "AITelecomNetworkCapacityPlanner"
+    ],
+    "consolidatedFromApps": [
+      "telecom-communications/telecom-customer-experience-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITelecomNetworkCapacityPlanner",
+        "path": "backend/routes/aiBacklog.js:142",
+        "route": "/coverage/whatif",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      }
+    ]
+  }
+]

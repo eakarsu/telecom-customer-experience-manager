@@ -1,0 +1,28 @@
+{
+  "id": "telecom-customer-experience-manager",
+  "title": "Telecom Customer Experience Manager App",
+  "industry": "Telecom & Communications",
+  "industryId": "telecom-communications",
+  "specialization": "Telecom Customer Experience Manager",
+  "sourcePlatformGroup": "telecom-communications-platform",
+  "sources": [
+    "AITelecomCustomerExperienceManager",
+    "AITelecomNetworkCapacityPlanner"
+  ],
+  "featureCount": 155,
+  "candidateFeatureCount": 158,
+  "eliminatedSimilarFeatures": 3,
+  "evidenceCount": 450,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 0,
+    "seededTables": 0,
+    "seededRows": 0
+  },
+  "visibleFeatureCount": 95,
+  "featureVisibilityMode": "source-backed-fallback"
+}
