@@ -3,7 +3,7 @@
 Industry: **Telecom & Communications**  
 Specialization: **Telecom Customer Experience Manager**
 
-This standalone application consolidates source-backed capabilities into 164 optimized features, including 96 visible data-backed or AI-enabled views. Its public demo SQLite database contains 0 sanitized source rows across 0 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 164 optimized features, including 9 visible data-backed or AI-enabled views. Its public demo SQLite database contains 0 sanitized source rows across 0 imported tables and 120 operational workflow records.
 
 ## Run locally
 

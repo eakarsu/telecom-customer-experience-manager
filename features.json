@@ -359,10 +359,12 @@
     "canonicalKey": "appointment",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/appointments"
+      "/appointments",
+      "/usage-tracking?tool=appointments"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -371,6 +373,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/NonAIFeaturePage.js:64",
+        "route": "/usage-tracking?tool=appointments",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "page",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -705,12 +714,14 @@
     "canonicalKey": "call quality rca",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/CallQualityRCA",
-      "/call-quality-rca"
+      "/call-quality-rca",
+      "/call-quality-rca?tool=call-quality-rca"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -719,6 +730,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CallQualityRCA.js:50",
+        "route": "/call-quality-rca?tool=call-quality-rca",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -1543,12 +1561,14 @@
     "canonicalKey": "churn predict",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ChurnPredict",
-      "/churn-predict"
+      "/churn-predict",
+      "/churn-predict?tool=churn-predict"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -1557,6 +1577,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/ChurnPredict.js:48",
+        "route": "/churn-predict?tool=churn-predict",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -2056,12 +2083,14 @@
     "canonicalKey": "customer health score",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/CustomerHealthScore",
-      "/customer-health-score"
+      "/customer-health-score",
+      "/customer-health-score?tool=customer-health-score"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -2070,6 +2099,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/CustomerHealthScore.js:44",
+        "route": "/customer-health-score?tool=customer-health-score",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -2157,10 +2193,12 @@
     "canonicalKey": "customer profile",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/customer-profiles"
+      "/customer-profiles",
+      "/usage-tracking?tool=customer-profiles"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -2169,6 +2207,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/NonAIFeaturePage.js:5",
+        "route": "/usage-tracking?tool=customer-profiles",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "page",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -3171,12 +3216,14 @@
     "canonicalKey": "dynamic plan recommendation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/DynamicPlanRecommendations",
-      "/dynamic-plan-recommendations"
+      "/dynamic-plan-recommendations",
+      "/dynamic-plan-recommendations?tool=dynamic-plan-recommendations"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -3185,6 +3232,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/DynamicPlanRecommendations.js:44",
+        "route": "/dynamic-plan-recommendations?tool=dynamic-plan-recommendations",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -5386,10 +5440,12 @@
     "canonicalKey": "history payment",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/payment-history"
+      "/payment-history",
+      "/usage-tracking?tool=payment-history"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -5398,6 +5454,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/NonAIFeaturePage.js:44",
+        "route": "/usage-tracking?tool=payment-history",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "page",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -6237,10 +6300,12 @@
     "canonicalKey": "support ticket",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/support-tickets"
+      "/support-tickets",
+      "/usage-tracking?tool=support-tickets"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -6249,6 +6314,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/NonAIFeaturePage.js:26",
+        "route": "/usage-tracking?tool=support-tickets",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "page",
         "sourceProject": "AITelecomCustomerExperienceManager",
@@ -6441,10 +6513,12 @@
     "canonicalKey": "tracking usage",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/usage-tracking"
+      "/usage-tracking",
+      "/usage-tracking?tool=usage-tracking"
     ],
     "sourceProjects": [
       "AITelecomCustomerExperienceManager"
@@ -6453,6 +6527,13 @@
       "telecom-communications/telecom-customer-experience-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITelecomCustomerExperienceManager",
+        "path": "frontend/src/pages/NonAIFeaturePage.js:83",
+        "route": "/usage-tracking?tool=usage-tracking",
+        "originApp": "telecom-communications/telecom-customer-experience-manager"
+      },
       {
         "kind": "page",
         "sourceProject": "AITelecomCustomerExperienceManager",
