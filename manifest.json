@@ -9,10 +9,10 @@
     "AITelecomCustomerExperienceManager",
     "AITelecomNetworkCapacityPlanner"
   ],
-  "featureCount": 155,
-  "candidateFeatureCount": 158,
-  "eliminatedSimilarFeatures": 3,
-  "evidenceCount": 450,
+  "featureCount": 164,
+  "candidateFeatureCount": 166,
+  "eliminatedSimilarFeatures": 2,
+  "evidenceCount": 472,
   "aiPageCount": 0,
   "sourceAIPageCount": 0,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
@@ -23,6 +23,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 95,
+  "visibleFeatureCount": 96,
   "featureVisibilityMode": "source-backed-fallback"
 }
